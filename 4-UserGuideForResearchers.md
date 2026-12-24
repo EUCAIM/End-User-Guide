@@ -53,7 +53,7 @@ By selecting a dataset, clicking on its name, you can view all its relevant info
 The repository has several networks, each network has several imaging biobanks, each imaging biobank can have several datasets, and so on.
 This structure allows you to efficiently explore the resources and understand the potential of the platform before committing to the registration process. Research datasets are organised according to the minimal units in which they can be accessed. In some cases, datasets correspond to all the data in a repository related to a specific cancer type. In other cases, datasets correspond to individual data holders, depending on the conditions of the data transfer or data sharing agreements.
 
-### 3.2.4 Other relevant information
+### 4.2.4 Other relevant information
 
 Additionally, in the dashboard main page (see figure 4-10), you can watch our latest platform webinar, held in March 2024, which provides a comprehensive tutorial on how to use the platform and access the components, as well as addresses several interesting questions from participants.
 
@@ -215,18 +215,22 @@ The user is provided with three directories:
 
 Any other folder is considered as volatile and data stored on it will disappear once the job has finished or the VRE is deleted. Data stored in the persistent home directory will remain available across the lifetime of the applications.
 
-## 4.9. Reference Node at the Euro-BioImaging Medical Imaging Repository
-The Euro-BioImaging Medical Imaging Repository (a reference node in EUCAIM) focussed on storing data for Data Holders. The Euro-BioImaging Medical Imaging Repository service is an XNAT instance operated by Health-RI. To access the data that is on the Euro-BioImaging Medical Imaging Repository, the first step that you should do is to request an account for the Euro-BioImaging XNAT ([https://xnat.health-ri.nl](https://xnat.health-ri.nl)). This can be done at the EUCAIM Helpdesk (Section 3.9) who will forward the request to the Health-RI helpdesk at [https://trait.topdesk.net/](https://trait.topdesk.net/). You will receive an email asking to agree with the Health-RI data access policy and will receive your credentials. The Euro-BioImaging XNAT is currently in the process of implementing single sign-on which will allow using the same credentials as the ones used in EUCAIM in the future.
+## 4.9. Reference Node at at Health-RI
+The Health-RI Reference node (also refered to as the Health-RI XNAT or Euro-BioImaging Medical Imaging Repository) focusses on storing data for Data Holders and providing access to Data Users. TThe reference node is an XNAT instance operated by Health-RI, see their website for the [technical information](https://www.healthdata.nl/en/services/health-ri-xnat-medical-imaging-service).
 
-Before the access is granted, the responsible person of the dataset has to update the profile in the XNAT to give access to the specific dataset. They can also contact the Health-RI helpdesk for further assistance.
+To obtain access to data, please follow the steps for user registration (4.3), search data (4.5) and requesting access (4.6) above. 
+
+When access is granted, the dataset manager will submit a helpdesk ticket to notify the Health-RI servicedesk (support group: "Health-RI Reference Node / XNAT"). The information that Health-RI needs are: the dataset for which access has been granted (name and EUCAIM catalogue ID) and user information (name, organisation and e-mail address at organisation). Including the Negotiation PDF will also suffice. Collaborator access rights will be granted by default.
+
+The Health-RI service desk will follow up on your granted access and your Health-RI XNAT credentials. For completion of the user access request please read the [Health-RI Terms and Conditions](https://www.health-ri.nl/en/terms-and-conditions). In case of questions, please make a ticket in the EUCAIM helpdesk (support group: "Health-RI Reference Node / XNAT") for further assistance.
 
 ## 4.9.1 Accessing data through the web-interface
 
-You will need to be logged in to the Euro-BioImaging XNAT to access most image datasets. If you are not logged in or do not have access granted to your account, figure 4-31 shows it up, indicating there is no access to the project data:
+You will need to be logged in to the Health-RI XNAT to access most image datasets. If you are not logged in or do not have access granted to your account, figure 4-31 shows it up, indicating there is no access to the project data:
 
 ![Figure 4-31: Access denial.](figures/image4-31.avif)
 
-Logging in can be done at the homepage, or by clicking “Login” at the top-right corner of the screen. Use your Euro-BioImaging XNAT credentials to log in (see figure 4-32).
+Logging in can be done at the homepage, or by clicking “Login” at the top-right corner of the screen. Use your Health-RI XNAT credentials to log in (see figure 4-32).
 
 ![Figure 4-32: Logging the platform.](figures/image4-32.png)
 
@@ -250,7 +254,7 @@ XNAT also has a built-in DICOM viewer, i.e. the OHIF viewer by the Open Health I
 
 By default, holding the left mouse button can be used to adjust the window width and level. The scroll wheel can be used to scroll through slices, holding the right mouse button is for zooming in/out. At the menu bar you can select multiple controls, for example to change the left mouse button to “stack scroll” instead of “window” akin to a radiological PACS. In the left column, multiple series are shown of the same experiment (if available).
 
-![Figure 4-37: visualisation of images in the EuroBioImaging reference node.](figures/image4-38.avif)
+![Figure 4-37: visualisation of images in the Health-RI reference node.](figures/image4-38.avif)
 
 ## 4.9.2 Using python to download data
 
