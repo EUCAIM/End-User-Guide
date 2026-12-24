@@ -216,7 +216,7 @@ The user is provided with three directories:
 Any other folder is considered as volatile and data stored on it will disappear once the job has finished or the VRE is deleted. Data stored in the persistent home directory will remain available across the lifetime of the applications.
 
 ## 4.9. Reference Node at at Health-RI
-The Health-RI Reference node (also refered to as the Health-RI XNAT or Euro-BioImaging Medical Imaging Repository) focusses on storing data for Data Holders and providing access to Data Users. TThe reference node is an XNAT instance operated by Health-RI, see their website for the [technical information](https://www.healthdata.nl/en/services/health-ri-xnat-medical-imaging-service).
+The Health-RI Reference node (also refered to as the Health-RI XNAT or Euro-BioImaging Medical Imaging Repository) focusses on storing data for Data Holders and providing access to Data Users. The reference node is an XNAT instance operated by Health-RI, see their website for the [technical information](https://www.healthdata.nl/en/services/health-ri-xnat-medical-imaging-service).
 
 To obtain access to data, please follow the steps for user registration (4.3), search data (4.5) and requesting access (4.6) above. 
 
@@ -238,7 +238,7 @@ Once logged in, you can access the project data. The top grey box displays gener
 
 ![Figure 4-33: Information per dataset.](figures/image4-33.avif)
 
-Clicking on the subject ID reveals a screen with additional information on the subject. For example, it shows the date the subject was added to the Euro-BioImaging XNAT data repository, as well as all imaging sessions (called “Experiments”), modalities and their dates associated with the subject (see figure 4-34).
+Clicking on the subject ID reveals a screen with additional information on the subject. For example, it shows the date the subject was added to the Health-RI XNAT data repository, as well as all imaging sessions (called “Experiments”), modalities and their dates associated with the subject (see figure 4-34).
 
 ![Figure 4-34: Detailed information of a subject.](figures/image4-34.avif)
 
