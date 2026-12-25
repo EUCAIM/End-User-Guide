@@ -1,0 +1,10 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: End-User Guide
+  structure:
+    - type: space
+      key: end-user-guide
+      title: End-User Guide
+      path: /
+      content:
+        directory: ./
